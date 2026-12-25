@@ -278,5 +278,3 @@ int KColorCollection::changeColor(const QColor &oldColor,
 {
     return changeColor(findColor(oldColor), newColor, newColorName);
 }
-
-#include "KColorCollection.moc"
